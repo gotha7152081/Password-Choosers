@@ -23,7 +23,7 @@ How to Use
 	Password Chooser 3.vbs
 
 Or
-1. Open PowerShell in the same directory where the LaunchPC2.py file is.
+1. Open PowerShell in the same directory where the LaunchPC3.py file is.
 2. Type "python LaunchPC3.py"
 
 4. Follow the prompts:
