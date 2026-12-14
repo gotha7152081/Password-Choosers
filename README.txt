@@ -1,4 +1,4 @@
-Password Chooser 4
+Password Chooser 5
 
 A simple Command Line Interface (CLI) password chooser in Python. This application chooses passwords based on user-defined criteria such as length, inclusion of uppercase letters, lowercase letters, numbers, symbols and spaces. It now tells you where to copy and paste the password.
 
@@ -7,7 +7,7 @@ Features
 * Allows users to specify the password length.
 * Allows users to include uppercase letters, lowercase letters, numbers, symbols and spaces in the password.
 * Generates a secure, random password based on the selected criteria.
-* Tells you where to copy.
+* You can copy your password.
 
 Requirements
 
@@ -20,11 +20,11 @@ How to Use
 2. Go to the project directory.
 3. Run the script using the executable containing the app's name:
 
-	Password Chooser 4.vbs
+	Password Chooser 5.vbs
 
 Or
 1. Open PowerShell in the same directory where the LaunchPC4.txt file is.
-2. Type "python LaunchPC4.txt"
+2. Type "python LaunchPC5.txt"
 
 4. Follow the prompts:
 
@@ -42,7 +42,6 @@ Include lowercase letters? (y/n): y
 Include numbers? (y/n): y
 Include symbols? (y/n): y
 Include spaces? (y/n): y
-                    ________
 Generated Password: X <6 z(G
 
 ___________________________
