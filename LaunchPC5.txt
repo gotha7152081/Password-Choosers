@@ -1,6 +1,22 @@
+import os
 import random
 import string
+import subprocess
 import time
+
+def copy_to_clipboard(text):
+    if os.name == 'nt':  # Windows
+        subprocess.run(['clip'], input=text, text=True, check=True)
+    elif os.uname().sysname == 'Darwin':  # macOS
+        subprocess.run(['pbcopy'], input=text, text=True, check=True)
+    else:  # Linux / Android (Termux)
+        for cmd in [['termux-clipboard-set'], ['wl-copy'], ['xclip', '-selection', 'clipboard'], ['xsel', '--clipboard', '--input']]:
+            try:
+                subprocess.run(cmd, input=text, text=True, check=True)
+                return
+            except FileNotFoundError:
+                continue
+        raise RuntimeError("No clipboard utility found on this system.")
 
 def generate_password(length, use_uppercase, use_lowercase, use_numbers, use_symbols, use_spaces):
     pools = []
@@ -94,10 +110,16 @@ def main():
             hold_open()
         
         password = generate_password(length, use_uppercase, use_lowercase, use_numbers, use_symbols, use_spaces)
-        label = "Generated Password: "
-        print(" " * len(label) + "_" * len(password))
-        print(f"{label}{password}")
+        print(f"Generated Password: {password}")
         
+        copy_choice = get_yes_no("Copy password to clipboard? (y/n): ")
+        if copy_choice is None:
+            print("That option is invalid. Only 'y' or 'n' is allowed. Restart the app to try again.")
+            hold_open()
+        elif copy_choice:
+            copy_to_clipboard(password)
+            print("Password copied to clipboard.")
+
         time.sleep(1.25)
         print("You can close the app now.")
         hold_open()
