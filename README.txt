@@ -1,6 +1,6 @@
 Password Chooser 5
 
-A simple Command Line Interface (CLI) password chooser in Python. This application chooses passwords based on user-defined criteria such as length, inclusion of uppercase letters, lowercase letters, numbers, symbols and spaces. It now tells you where to copy and paste the password.
+A simple Command Line Interface (CLI) password chooser in Python. This application chooses passwords based on user-defined criteria such as length, inclusion of uppercase letters, lowercase letters, numbers, symbols and spaces. It now copies the password for you.
 
 Features
 
