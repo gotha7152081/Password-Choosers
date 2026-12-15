@@ -23,7 +23,7 @@ How to Use
 	Password Chooser 5.vbs
 
 Or
-1. Open PowerShell in the same directory where the LaunchPC4.txt file is.
+1. Open PowerShell in the same directory where the LaunchPC5.txt file is.
 2. Type "python LaunchPC5.txt"
 
 4. Follow the prompts:
